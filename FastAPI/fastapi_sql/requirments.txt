@@ -1,0 +1,6 @@
+SQLAlchemy
+SQLAlchemy[asyncio]
+uvicorn[standard]
+aiosqlite
+fastapi
+pydantic[email]
